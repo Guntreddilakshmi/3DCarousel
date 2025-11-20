@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small defaults used by the demo */
+:root { --bg:#0b0b0b; }
+html,body,#root { height: 100%; }
+body {
+  background: var(--bg);
+  color: #fff;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.scene-title { letter-spacing: 6px; }
+.transform-style-3d { transform-style: preserve-3d; }
